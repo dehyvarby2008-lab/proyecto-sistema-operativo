@@ -4,3 +4,6 @@ out/
 *.iml
 *.class
 *.log
+.shm_cache.bin
+.DS_Store
+Thumbs.db
