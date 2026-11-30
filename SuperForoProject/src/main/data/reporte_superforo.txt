@@ -1,0 +1,6 @@
+=== REPORTE CONSOLIDADO: SuperForo Uniamazonia ===
+Usuarios institucionales registrados: 5
+Comunidades temáticas activas: 3
+Publicaciones activas totales: 3
+Preguntas resueltas: 1
+Avisos oficiales vigentes: 1
